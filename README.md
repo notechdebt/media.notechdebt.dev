@@ -8,6 +8,7 @@ They live here, not in the notechdebt.dev repo, because notechdebt.dev is served
 |---|---|
 | `pearl-demo.mp4` | https://notechdebt.dev/apps/pearl/ |
 | `opal-demo.mp4` | https://notechdebt.dev/apps/opal/ |
+| `opal-site-conversion.mp4` | https://notechdebt.dev/apps/render-markdown-alternative/ |
 
 ## Setup (once)
 
